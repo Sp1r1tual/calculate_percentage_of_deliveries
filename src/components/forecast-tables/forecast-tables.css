@@ -1,0 +1,16 @@
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 10px 6px; border-bottom: 1px solid var(--line); text-align: left; }
+th { color: var(--mute); font-size: 12px; font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.num { text-align: right; }
+.is-up { color: var(--accent); font-weight: 600; }
+.is-down { color: var(--bad); font-weight: 600; }
+tr.is-goal td { background: var(--accent-soft); }
+tr.is-goal td:first-child { border-radius: 10px 0 0 10px; }
+tr.is-goal td:last-child { border-radius: 0 10px 10px 0; }
+
+@media (max-width: 360px) {
+  table { font-size: 13px; }
+  th, td { padding: 8px 4px; }
+}

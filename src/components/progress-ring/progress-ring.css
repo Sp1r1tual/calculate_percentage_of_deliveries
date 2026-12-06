@@ -1,0 +1,16 @@
+.ring { --ring: 164px; position: relative; flex: none; width: var(--ring); height: var(--ring); }
+.ring svg { width: 100%; height: 100%; }
+.ring path { fill: none; stroke-width: 16; stroke-linecap: round; transition: stroke .3s; }
+.ring__label { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ring__label small { color: var(--mute); font-size: calc(var(--ring) * .08); }
+.ring__label b { font-size: calc(var(--ring) * .165); line-height: 1.1; letter-spacing: -.02em; white-space: nowrap; }
+
+@media (max-width: 459px) {
+  .ring { --ring: 196px; }
+}
+@media (max-width: 360px) {
+  .ring { --ring: 180px; }
+}
+@media (min-width: 960px) {
+  .ring { --ring: 200px; }
+}

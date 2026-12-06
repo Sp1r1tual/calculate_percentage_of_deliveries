@@ -1,0 +1,27 @@
+.app { max-width: 520px; margin: 0 auto; min-height: 100vh; }
+.layout { padding-top: 16px; }
+
+@media (max-width: 360px) {
+  .layout { padding-top: 12px; }
+}
+@media (min-width: 600px) {
+  .app { max-width: 720px; }
+  .layout { padding-top: 20px; }
+}
+@media (min-width: 960px) {
+  .app { max-width: 1180px; }
+  .spacer { display: none; }
+  .layout { display: grid; gap: 24px; align-items: stretch; padding: 24px 24px 0; margin-bottom: 24px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "data result" "need need" "up down"; }
+  .layout__side, .layout__main { display: contents; }
+  .layout .card { margin: 0; }
+  #data { grid-area: data; display: flex; flex-direction: column; justify-content: center; }
+  #result { grid-area: result; justify-content: center; }
+  #forecast { grid-area: need; }
+  #upCard { grid-area: up; }
+  #downCard { grid-area: down; }
+}
+@media (min-width: 1260px) {
+  .layout { grid-template-columns: minmax(360px, 420px) 1fr 1fr; grid-template-areas: "data need need" "result up down"; }
+}
